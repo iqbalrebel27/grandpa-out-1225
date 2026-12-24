@@ -16,6 +16,6 @@ His Own Birthday Surprise". `main.py` (stdlib only) copies the
 bundled `entry.jpg` (1024x1024) to `entry.png` in the output
 directory.
 
-![make.fun](https://make.fun/badge/u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401.svg)
-![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401/iqbalrebel27/grandpa-out-1225/rank.svg)
-![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401/iqbalrebel27/grandpa-out-1225/reward.svg)
+[![make.fun](https://make.fun/badge/u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401)
+[![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401/iqbalrebel27/grandpa-out-1225/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401/iqbalrebel27/grandpa-out-1225/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401)
